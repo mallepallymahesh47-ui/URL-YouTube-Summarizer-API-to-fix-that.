@@ -1,21 +1,76 @@
-🔍 Problem:
-Most People waste hours reading through long articles or watching full YouTube videos just to extract one key insight.
+# 🔗 URL & YouTube Summarizer API
 
-I built a URL & YouTube Summarizer API to fix that.
+## 🚀 Overview
 
-Feed it any YouTube video or website link — get a clean summary in seconds.
+Most people spend hours reading long articles or watching entire YouTube videos just to extract a single key insight.
 
-What's under the hood: 
-🔗 LangChain for content loading & summarization
-⚡ FastAPI for a blazing-fast
-🧠 Ollama (Gemma3:1b) running locally
-🛡️ Error handling 
-✅ Tested end-to-end in Postman 
-📄 Auto-generated Swagger docs
+This project solves that problem.
 
-Drop a YouTube or Website Link → get a summary. 
+The **URL & YouTube Summarizer API** allows you to input any **website link or YouTube URL** and get a **concise, structured summary in seconds**.
 
-Before writing a single line of code, I mapped the entire flow on paper.
-Sometimes the best debugging tool is a pen and paper.
+---
 
-🔨 Built with: • Python • FastAPI • LangChain • Ollama • Uvicorn
+## 🎯 Features
+
+- 🔍 Extracts content from:
+  - YouTube videos
+  - Web articles
+- ✨ Generates clean, readable summaries
+- ⚡ High-performance API built with FastAPI
+- 🧠 Runs locally using Ollama (Gemma3:1b)
+- 🛡️ Robust error handling
+- 📄 Auto-generated Swagger API documentation
+- ✅ Fully tested using Postman
+
+---
+
+## 🏗️ Tech Stack
+
+- Python
+- FastAPI
+- LangChain
+- Ollama (Gemma3:1b)
+- Uvicorn
+
+---
+
+## ⚙️ How It Works
+
+1. User provides a URL (YouTube or Website)
+2. LangChain loads and processes the content
+3. Text is passed to the local LLM (Gemma via Ollama)
+4. Model generates a concise summary
+5. API returns structured output
+
+---
+
+## 📡 API Endpoint
+
+### POST /summarize
+
+#### Request Body
+
+```json
+{
+  "url": "https://example.com/article-or-youtube-link"
+}
+```
+
+#### Response
+
+```json
+{
+  "summary": "Your generated summary appears here..."
+}
+```
+
+---
+
+## 🧪 Testing
+
+- Tested end-to-end using Postman
+- Handles invalid URLs, unsupported content, and empty inputs
+
+
+
+
