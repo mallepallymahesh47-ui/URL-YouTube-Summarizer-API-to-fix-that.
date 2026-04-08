@@ -1,0 +1,21 @@
+[project]
+name = "2-yt-website-url-summerizer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "bs4>=0.0.2",
+    "fastai>=2.8.7",
+    "fastapi[standard]>=0.135.1",
+    "langchain>=1.2.13",
+    "langchain-community>=0.4.1",
+    "langchain-ollama>=1.0.1",
+    "pytube>=15.0.0",
+    "streamlit>=1.55.0",
+    "unstructured",
+    "uvicorn",
+    "validator>=0.7.1",
+    "validators>=0.35.0",
+    "youtube-transcript-api>=1.2.4",
+]
